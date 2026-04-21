@@ -252,6 +252,6 @@ Academic project for educational purposes.
 
 ---
 
-**Author:** Student Project  
+**Author:** K Chandan Jayasimha
 **Course:** Intent-Aware Network Stack  
 **Date:** April 2026
